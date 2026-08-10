@@ -13,7 +13,7 @@ Example:
 	var client = new NetatmoClient(clientId, clientSecret, refreshToken);
 
 	NAStationDataResponse? stations = await client.Getstationsdata.GetAsync();
-	foreach (NAMain device in stations.Body.Devices)
+	foreach (var device in stations.Body.Devices)
 	{
 		Console.WriteLine($"Station: {device.StationName}");
 		Console.WriteLine($"Temperature: {device.DashboardData?.Temperature}°C");
