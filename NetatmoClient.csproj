@@ -4,7 +4,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <PackageTags>netatmo; httpclient; </PackageTags>
+    <PackageTags>netatmo; client; httpclient; smart; home; smarthome; smart-home; automation</PackageTags>
     <RepositoryUrl>https://github.com/Jungbluth11/NetatmoClient</RepositoryUrl>
     <PackageProjectUrl>https://github.com/Jungbluth11/NetatmoClient</PackageProjectUrl>
     <PackageReadmeFile>ReadMe.md</PackageReadmeFile>
